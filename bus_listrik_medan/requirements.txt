@@ -1,0 +1,4 @@
+pandas>=2.0
+instaloader>=4.11
+playwright>=1.44
+emoji>=2.10

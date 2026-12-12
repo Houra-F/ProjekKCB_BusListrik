@@ -1,0 +1,13 @@
+Total raw: 1490
+  - tiktok: 679
+  - instagram: 424
+  - threads: 387
+Dihapus komentar kosong: 0
+Dihapus duplikat (platform+comment_id): 132
+Dihapus bot/spam: 10
+Dihapus tanpa teks bermakna (hanya emoji/tag/link): 54
+Dihapus duplikat isi / teks identik >3x: 5
+Dataset akhir: 1289
+  - tiktok: 645
+  - instagram: 391
+  - threads: 253
