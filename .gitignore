@@ -1,0 +1,13 @@
+# data mentah berisi username asli
+bus_listrik_medan/data/raw/
+bus_listrik_medan/backup*/
+# sesi login scraper (berisi cookie, jangan pernah di-commit)
+bus_listrik_medan/data/state_*.json
+*.session
+# umum
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+*.pt
+*.safetensors
+model_indobert*/
