@@ -1,0 +1,9 @@
+Metrik,Model lama (NB + BoW),IndoBERT (rata-rata 3 seed)
+Akurasi,0.781,0.825
+F1-macro,0.632,0.75
+Recall Negatif,0.367,0.667
+Recall Netral,0.922,0.859
+Recall Positif,0.5,0.812
+F1 Negatif,0.478,0.636
+F1 Netral,0.865,0.89
+F1 Positif,0.552,0.723
